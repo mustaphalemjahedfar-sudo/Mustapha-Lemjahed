@@ -28,5 +28,5 @@ I am a self-driven and curious developer focused on building clean, responsive, 
 ---
 
 ### 📫 Contact
-- 📧 Email: [your-email@example.com]
+- 📧 Email: mustaphalemjahedfar@gmail.com
 - 📱 Phone: +212 7 82 77 20 98
